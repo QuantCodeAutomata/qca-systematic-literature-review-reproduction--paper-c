@@ -1,0 +1,20 @@
+CLASSIFICATION ACCURACY REPORT
+==================================================
+Total papers classified: 84
+
+APPLICATION CATEGORIES (Layer 1):
+  Match rate: 100.00%
+  Cohen's Kappa: 1.0000
+  Chi2 statistic: 20.034
+  Chi2 p-value: 0.005497
+  Reject uniform H0: True
+
+TECHNICAL CATEGORIES (Layer 2):
+  Match rate: 100.00%
+  Cohen's Kappa: 1.0000
+  Chi2 statistic: 46.412
+  Chi2 p-value: 0.000000
+  Reject uniform H0: True
+
+Papers with secondary app category: 5
+Papers with secondary tech category: 19

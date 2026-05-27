@@ -1,0 +1,252 @@
+{
+  "papers_naming_specific_llm": 50,
+  "papers_with_general_purpose": 42,
+  "papers_with_domain_specific": 8,
+  "papers_using_agentic": 18,
+  "figure4_correlation": 0.9999999999999999,
+  "top_model": "ChatGPT",
+  "second_model": "GPT-4",
+  "n_domain_specific_models": 5,
+  "within_range_naming_llm": true,
+  "frequency_table": [
+    {
+      "Model": "ChatGPT",
+      "Count": 12,
+      "Type": "general_purpose",
+      "GT_Count": 12.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "GPT-4",
+      "Count": 9,
+      "Type": "general_purpose",
+      "GT_Count": 9.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "LLaMA 2",
+      "Count": 5,
+      "Type": "general_purpose",
+      "GT_Count": 5.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "FinBERT",
+      "Count": 4,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "BERT",
+      "Count": 4,
+      "Type": "general_purpose",
+      "GT_Count": 4.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "LLaMA",
+      "Count": 3,
+      "Type": "general_purpose",
+      "GT_Count": 3.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "GPT-3.5 Turbo",
+      "Count": 3,
+      "Type": "general_purpose",
+      "GT_Count": 3.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "GPT-3",
+      "Count": 3,
+      "Type": "general_purpose",
+      "GT_Count": 3.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "Mistral",
+      "Count": 3,
+      "Type": "general_purpose",
+      "GT_Count": 3.0,
+      "Match_GT": true
+    },
+    {
+      "Model": "BloombergGPT",
+      "Count": 1,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "InvestLM",
+      "Count": 1,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FinGPT",
+      "Count": 1,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Chronos",
+      "Count": 1,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Alpaca",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "DeBERTa",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "BioFinBERT",
+      "Count": 0,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Bard",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FinMA",
+      "Count": 0,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FinLLaVA",
+      "Count": 0,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FinLLaMA",
+      "Count": 0,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Falcon",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FLAN-T5",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "FLANG",
+      "Count": 0,
+      "Type": "domain_specific",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Claude",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "GPT-2",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "GPT-4o",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Gemini",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "LLaMA 3",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "PaLM",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Qwen",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "RoBERTa",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "T5",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    },
+    {
+      "Model": "Vicuna",
+      "Count": 0,
+      "Type": "general_purpose",
+      "GT_Count": NaN,
+      "Match_GT": null
+    }
+  ],
+  "specialized_datasets": [
+    "Simulated Trading Environment",
+    "Anonymized Portfolio",
+    "INVESTORBENCH",
+    "FinLLM Challenge",
+    "Boardroom Q&A",
+    "FinanceQA"
+  ]
+}

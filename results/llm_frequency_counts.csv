@@ -1,0 +1,34 @@
+Model,Count,Type,GT_Count,Match_GT
+ChatGPT,12,general_purpose,12.0,True
+GPT-4,9,general_purpose,9.0,True
+LLaMA 2,5,general_purpose,5.0,True
+FinBERT,4,domain_specific,,
+BERT,4,general_purpose,4.0,True
+LLaMA,3,general_purpose,3.0,True
+GPT-3.5 Turbo,3,general_purpose,3.0,True
+GPT-3,3,general_purpose,3.0,True
+Mistral,3,general_purpose,3.0,True
+BloombergGPT,1,domain_specific,,
+InvestLM,1,domain_specific,,
+FinGPT,1,domain_specific,,
+Chronos,1,domain_specific,,
+Alpaca,0,general_purpose,,
+DeBERTa,0,general_purpose,,
+BioFinBERT,0,domain_specific,,
+Bard,0,general_purpose,,
+FinMA,0,domain_specific,,
+FinLLaVA,0,domain_specific,,
+FinLLaMA,0,domain_specific,,
+Falcon,0,general_purpose,,
+FLAN-T5,0,general_purpose,,
+FLANG,0,domain_specific,,
+Claude,0,general_purpose,,
+GPT-2,0,general_purpose,,
+GPT-4o,0,general_purpose,,
+Gemini,0,general_purpose,,
+LLaMA 3,0,general_purpose,,
+PaLM,0,general_purpose,,
+Qwen,0,general_purpose,,
+RoBERTa,0,general_purpose,,
+T5,0,general_purpose,,
+Vicuna,0,general_purpose,,

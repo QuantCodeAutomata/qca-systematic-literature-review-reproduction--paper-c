@@ -1,0 +1,40 @@
+{
+  "total_papers_raw": 84,
+  "total_papers_filtered": 84,
+  "total_excluded": 0,
+  "validation": {
+    "total_papers": 84,
+    "target_papers": 84,
+    "within_acceptable_range": true,
+    "year_distribution": {
+      "2022": 2,
+      "2023": 25,
+      "2024": 57
+    },
+    "venue_type_distribution": {
+      "arXiv_preprint": 73,
+      "conference": 5,
+      "workshop": 4,
+      "journal": 2
+    },
+    "has_paper_numbers": true,
+    "paper_numbers_sequential": true
+  },
+  "year_distribution": {
+    "2022": 2,
+    "2023": 25,
+    "2024": 57
+  },
+  "venue_type_distribution": {
+    "arXiv_preprint": 73,
+    "conference": 5,
+    "workshop": 4,
+    "journal": 2
+  },
+  "output_files": [
+    "/workspace/project/data/corpus_raw.csv",
+    "/workspace/project/data/corpus_filtered.csv",
+    "/workspace/project/data/corpus_metadata.json",
+    "/workspace/project/data/exclusion_log.csv"
+  ]
+}

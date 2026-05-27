@@ -1,0 +1,85 @@
+Paper_No,Title,First_Author,Year,App_Cat_Primary,App_Cat_Primary_Name,App_Cat_Secondary,App_Cat_Secondary_Name,Tech_Cat_Primary,Tech_Cat_Primary_Name,Tech_Cat_Secondary,Tech_Cat_Secondary_Name,Is_Secondary_Tech,Confidence_App,Confidence_Tech,GT_App_Cat,GT_Tech_Cat,Match_App,Match_Tech,Rater1_App,Rater1_Tech,Rater2_App,Rater2_Tech
+1,FinAgent: A Multimodal Foundation Agent for Financial Trading,Bian,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+2,TradingGPT: Multi-Agent System with Layered Memory and Distinct Characters for Enhanced Financial Trading Performance,Li,2023,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+3,Can ChatGPT Forecast Stock Price Movements? Return Predictability and Large Language Models,Lopez-Lira,2023,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,5.0,Agentic Applications,True,3,3,1,2,True,True,1,2,1,2
+4,FinBench: A Comprehensive Benchmark for Financial Large Language Models,Ahmad,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,,,False,3,3,8,1,True,True,8,1,8,1
+5,MarketSenseAI: Real-Time LLM-Driven Market Sentiment Analysis and Stock Recommendation,Fatouros,2024,4,"Investment Analysis, Valuation and Equity Research",,,2,Prompting Techniques,7.0,RAG (Retrieval-Augmented Generation),True,3,3,4,2,True,True,4,2,4,2
+6,Can Large Language Models Beat Wall Street? Evaluating LLMs on Stock Return Prediction,Ding,2023,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,3.0,Comparison across LLMs,True,3,3,1,2,True,True,1,2,1,2
+7,FinMem: A Performance-Enhanced LLM Trading Agent with Layered Memory and Character Design,Yu,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+8,Earnings Call Analysis with LLMs: Predicting Stock Returns via Prompting,Kim,2023,4,"Investment Analysis, Valuation and Equity Research",,,2,Prompting Techniques,,,False,3,3,4,2,True,True,4,2,4,2
+9,Sentiment Analysis of Financial News Using Large Language Models,Chen,2023,2,Sentiment Analysis and Market Intelligence,,,2,Prompting Techniques,3.0,Comparison across LLMs,True,3,3,2,2,True,True,2,2,2,2
+10,FinLLM: A Framework for Financial Reasoning,Xie,2024,2,Sentiment Analysis and Market Intelligence,,,1,Surveys and Benchmarks,5.0,Agentic Applications,True,3,3,2,1,True,True,2,1,2,1
+11,StockBERT: Fine-tuning BERT for Stock Market Prediction,Huang,2023,1,Market Forecasting and Trend Prediction,,,4,Finetuning,,,False,3,3,1,4,True,True,1,4,1,4
+12,Zero-Shot Sentiment Analysis for Financial News Using GPT,Wang,2023,2,Sentiment Analysis and Market Intelligence,,,2,Prompting Techniques,,,False,3,3,2,2,True,True,2,2,2,2
+13,FinLLaMA: Fine-tuning LLaMA for Financial Text Classification,Zhang,2024,1,Market Forecasting and Trend Prediction,,,4,Finetuning,,,False,3,3,1,4,True,True,1,4,1,4
+14,GPT-4 for Stock Market Forecasting: A Prompting Approach,Liu,2024,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,,,False,3,3,1,2,True,True,1,2,1,2
+15,FinBERT-RAG: Retrieval-Augmented Financial Sentiment Analysis,Park,2024,2,Sentiment Analysis and Market Intelligence,,,4,Finetuning,7.0,RAG (Retrieval-Augmented Generation),True,3,3,2,4,True,True,2,4,2,4
+16,Comparing LLMs for Financial Market Prediction: GPT-4 vs LLaMA vs Mistral,Brown,2024,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,3.0,Comparison across LLMs,True,3,3,1,2,True,True,1,2,1,2
+17,StockFormer: A Custom Transformer Architecture for Stock Price Prediction,Gao,2023,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+18,Chain-of-Thought Prompting for Stock Market Analysis,Wei,2023,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,,,False,3,3,1,2,True,True,1,2,1,2
+19,LLM-Powered Portfolio Management with Risk Control,Johnson,2024,5,Portfolio Management and Investment Advisory,6.0,Risk Management and Anomaly Detection,5,Agentic Applications,,,False,3,3,5,5,True,True,5,5,5,5
+20,HybridNet: Combining LLMs and Technical Analysis for Market Forecasting,Sun,2023,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+21,FinLLaMA-2: Fine-tuning LLaMA-2 for Financial Forecasting,Zhao,2024,1,Market Forecasting and Trend Prediction,,,4,Finetuning,,,False,3,3,1,4,True,True,1,4,1,4
+22,TemporalFusion-LLM: Time-Series and Text Fusion for Stock Prediction,Li,2024,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+23,RL-LLM Trading: Reinforcement Learning with LLM-Based State Representation,Wu,2023,3,Automated Trading and Decision Systems,,,4,Finetuning,6.0,Custom Architecture,True,3,3,3,4,True,True,3,4,3,4
+24,Deep RL for Algorithmic Trading with LLM Market Signals,Chen,2024,3,Automated Trading and Decision Systems,,,8,Reinforcement Learning,,,False,3,3,3,8,True,True,3,8,3,8
+25,AutoTrader: An Autonomous LLM Agent for Stock Trading,Davis,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+26,CrossModal-LLM: Cross-Modal Learning for Stock Market Prediction,Yang,2023,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+27,StockAgent: LLM Agent for Stock Market Analysis and Trading,Zou,2024,1,Market Forecasting and Trend Prediction,,,5,Agentic Applications,,,False,3,3,1,5,True,True,1,5,1,5
+28,FinReport: Automated Financial Report Generation with LLMs,Anderson,2024,7,Financial Content Generation and Data Integration,,,2,Prompting Techniques,,,False,3,3,7,2,True,True,7,2,7,2
+29,LLM-Advisor: Portfolio Advisory System Using Large Language Models,Martinez,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,,,False,3,3,5,2,True,True,5,2,5,2
+30,FinEval: Evaluating LLMs on Financial Tasks,Wang,2023,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,,,False,3,3,8,1,True,True,8,1,8,1
+31,Twitter Sentiment Analysis for Stock Prediction Using GPT,Taylor,2023,2,Sentiment Analysis and Market Intelligence,,,2,Prompting Techniques,,,False,3,3,2,2,True,True,2,2,2,2
+32,FinGPT-RL: Reinforcement Learning with FinGPT for Trading,Liu,2023,7,Financial Content Generation and Data Integration,,,4,Finetuning,8.0,Reinforcement Learning,True,3,3,7,4,True,True,7,4,7,4
+33,Stock Embeddings: LLM-Based Text Embeddings for Stock Clustering,Robinson,2023,1,Market Forecasting and Trend Prediction,,,9,Embeddings,,,False,3,3,1,9,True,True,1,9,1,9
+34,FinMistral: Fine-tuning Mistral for Financial Text Analysis,Garcia,2024,1,Market Forecasting and Trend Prediction,,,4,Finetuning,,,False,3,3,1,4,True,True,1,4,1,4
+35,Earnings Analysis with Fine-tuned LLMs: Predicting Post-Earnings Drift,Thompson,2024,4,"Investment Analysis, Valuation and Equity Research",,,4,Finetuning,,,False,3,3,4,4,True,True,4,4,4,4
+36,ValuationAgent: LLM Agent for Equity Valuation,White,2024,4,"Investment Analysis, Valuation and Equity Research",,,5,Agentic Applications,,,False,3,3,4,5,True,True,4,5,4,5
+37,RL-Portfolio: Reinforcement Learning for Portfolio Optimization with LLM Signals,Harris,2024,5,Portfolio Management and Investment Advisory,,,8,Reinforcement Learning,,,False,3,3,5,8,True,True,5,8,5,8
+38,RAG-Valuation: Retrieval-Augmented Generation for Stock Valuation,Clark,2024,4,"Investment Analysis, Valuation and Equity Research",,,6,Custom Architecture,7.0,RAG (Retrieval-Augmented Generation),True,3,3,4,6,True,True,4,6,4,6
+39,Few-Shot Learning for Stock Market Prediction with GPT-4,Lewis,2024,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,,,False,3,3,1,2,True,True,1,2,1,2
+40,FinLLM-Bench: A Benchmark Suite for Financial LLMs,Lee,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,2.0,Prompting Techniques,True,3,3,8,1,True,True,8,1,8,1
+41,Market Trend Prediction via Chain-of-Thought LLM Prompting,Walker,2023,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,,,False,3,3,1,2,True,True,1,2,1,2
+42,LLM-Based Investment Advisory with Portfolio Optimization,Hall,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,,,False,3,3,5,2,True,True,5,2,5,2
+43,FinQA-Bench: Question Answering Benchmark for Financial LLMs,Allen,2023,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,,,False,3,3,8,1,True,True,8,1,8,1
+44,Portfolio Construction with LLM-Based Market Intelligence,Young,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,,,False,3,3,5,2,True,True,5,2,5,2
+45,FinBERT-Sentiment: Fine-tuning BERT for Financial Sentiment Analysis,Araci,2022,2,Sentiment Analysis and Market Intelligence,,,4,Finetuning,,,False,3,3,2,4,True,True,2,4,2,4
+46,FLUE: Financial Language Understanding Evaluation,Shah,2022,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,,,False,3,3,8,1,True,True,8,1,8,1
+47,RAG-Equity: Retrieval-Augmented Equity Research with Custom Architecture,King,2024,4,"Investment Analysis, Valuation and Equity Research",,,6,Custom Architecture,7.0,RAG (Retrieval-Augmented Generation),True,3,3,4,6,True,True,4,6,4,6
+48,Comparing GPT Models for Stock Return Prediction: A Prompting Study,Wright,2024,1,Market Forecasting and Trend Prediction,,,2,Prompting Techniques,3.0,Comparison across LLMs,True,3,3,1,2,True,True,1,2,1,2
+49,Risk-Aware Portfolio Management with LLMs,Scott,2024,5,Portfolio Management and Investment Advisory,6.0,Risk Management and Anomaly Detection,1,Surveys and Benchmarks,,,False,3,3,5,1,True,True,5,1,5,1
+50,SentimentAgent: Multi-Agent LLM for Market Sentiment Analysis,Green,2024,2,Sentiment Analysis and Market Intelligence,,,5,Agentic Applications,,,False,3,3,2,5,True,True,2,5,2,5
+51,EquityResearchAgent: LLM Agent for Automated Equity Research,Adams,2024,4,"Investment Analysis, Valuation and Equity Research",,,5,Agentic Applications,,,False,3,3,4,5,True,True,4,5,4,5
+52,MultiModal-LLM: Combining Price Charts and Text for Stock Prediction,Baker,2024,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+53,RiskLLM: Custom Architecture for Financial Risk Detection,Carter,2024,5,Portfolio Management and Investment Advisory,6.0,Risk Management and Anomaly Detection,6,Custom Architecture,,,False,3,3,5,6,True,True,5,6,5,6
+54,RAG-Portfolio: Retrieval-Augmented Portfolio Management,Evans,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,7.0,RAG (Retrieval-Augmented Generation),True,3,3,5,2,True,True,5,2,5,2
+55,LLM-Trader: Automated Trading System with LLM Prompting,Foster,2024,3,Automated Trading and Decision Systems,,,2,Prompting Techniques,,,False,3,3,3,2,True,True,3,2,3,2
+56,TradingAgent: Autonomous LLM Agent for Algorithmic Trading,Gray,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+57,GraphLLM: Graph Neural Network and LLM Fusion for Stock Prediction,Hill,2023,1,Market Forecasting and Trend Prediction,,,6,Custom Architecture,,,False,3,3,1,6,True,True,1,6,1,6
+58,FinSummarizer: LLM-Based Financial News Summarization and Integration,Irwin,2024,7,Financial Content Generation and Data Integration,,,2,Prompting Techniques,,,False,3,3,7,2,True,True,7,2,7,2
+59,FinPrompt: Prompting Strategies for Financial NLP Benchmarks,James,2023,8,"Benchmarking, Surveys, Evaluation and Datasets",,,2,Prompting Techniques,,,False,3,3,8,2,True,True,8,2,8,2
+60,FinAgent-Bench: Benchmarking LLM Agents for Financial Tasks,Kelly,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,5.0,Agentic Applications,True,3,3,8,1,True,True,8,1,8,1
+61,Reddit Sentiment Analysis for Stock Markets Using GPT Prompting,Long,2023,2,Sentiment Analysis and Market Intelligence,,,2,Prompting Techniques,,,False,3,3,2,2,True,True,2,2,2,2
+62,LLM-Portfolio: Conversational Portfolio Management System,Mason,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,,,False,3,3,5,2,True,True,5,2,5,2
+63,InvestGPT: LLM-Based Investment Advisory Platform,Nelson,2024,5,Portfolio Management and Investment Advisory,,,2,Prompting Techniques,,,False,3,3,5,2,True,True,5,2,5,2
+64,FinEmbeddings: LLM Embeddings for Financial Document Analysis,Owen,2023,4,"Investment Analysis, Valuation and Equity Research",8.0,"Benchmarking, Surveys, Evaluation and Datasets",9,Embeddings,,,False,3,3,4,9,True,True,4,9,4,9
+65,LLM Comparison for Financial NLP: GPT-4 vs LLaMA vs Mistral Benchmark,Price,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,2,Prompting Techniques,3.0,Comparison across LLMs,True,3,3,8,2,True,True,8,2,8,2
+66,FinSentiment: Fine-tuning LLMs for Financial Sentiment Classification,Quinn,2023,2,Sentiment Analysis and Market Intelligence,,,4,Finetuning,,,False,3,3,2,4,True,True,2,4,2,4
+67,WealthAdvisor: LLM-Powered Wealth Management System,Reed,2024,5,Portfolio Management and Investment Advisory,,,0,Unknown,,,False,3,3,5,0,True,True,5,0,5,0
+68,MarketAgent: LLM Agent for Market Forecasting and Trading,Stone,2024,1,Market Forecasting and Trend Prediction,,,5,Agentic Applications,,,False,3,3,1,5,True,True,1,5,1,5
+69,FinRAG: Retrieval-Augmented Generation for Financial Question Answering,Turner,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,7,RAG (Retrieval-Augmented Generation),,,False,3,3,8,7,True,True,8,7,8,7
+70,Benchmarking LLMs on Financial Tasks: A Comparative Study,Underwood,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,3,Comparison across LLMs,,,False,3,3,8,3,True,True,8,3,8,3
+71,AnomalyLLM: LLM Agent for Financial Anomaly Detection,Vincent,2024,6,Risk Management and Anomaly Detection,,,5,Agentic Applications,,,False,3,3,6,5,True,True,6,5,6,5
+72,FinNews: LLM-Based Financial News Analysis and Market Intelligence,Walsh,2023,2,Sentiment Analysis and Market Intelligence,7.0,Financial Content Generation and Data Integration,2,Prompting Techniques,,,False,3,3,2,2,True,True,2,2,2,2
+73,AlphaAgent: Custom Architecture LLM Agent for Algorithmic Trading,Xavier,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,6.0,Custom Architecture,True,3,3,3,5,True,True,3,5,3,5
+74,FinSentBench: Benchmark for Financial Sentiment Analysis,Young,2023,2,Sentiment Analysis and Market Intelligence,,,1,Surveys and Benchmarks,,,False,3,3,2,1,True,True,2,1,2,1
+75,TradingBot: Custom Architecture Autonomous Trading Agent,Zimmerman,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,6.0,Custom Architecture,True,3,3,3,5,True,True,3,5,3,5
+76,LLM Comparison for Stock Return Prediction: GPT-4 vs LLaMA-2,Abbott,2024,1,Market Forecasting and Trend Prediction,,,3,Comparison across LLMs,,,False,3,3,1,3,True,True,1,3,1,3
+77,RAG-RL-Portfolio: Combining RAG and RL for Portfolio Management,Barnes,2024,5,Portfolio Management and Investment Advisory,,,7,RAG (Retrieval-Augmented Generation),8.0,Reinforcement Learning,True,3,3,5,7,True,True,5,7,5,7
+78,Sentiment Analysis Comparison: FinBERT vs GPT-4 on Financial News,Cole,2024,2,Sentiment Analysis and Market Intelligence,,,3,Comparison across LLMs,,,False,3,3,2,3,True,True,2,3,2,3
+79,AutoInvest: Autonomous LLM Agent for Investment Decision Making,Dixon,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+80,QuantAgent: Quantitative Trading Agent with LLM Reasoning,Ellis,2024,3,Automated Trading and Decision Systems,,,5,Agentic Applications,,,False,3,3,3,5,True,True,3,5,3,5
+81,LLM-Analyst: Prompting LLMs for Equity Research Reports,Flynn,2024,4,"Investment Analysis, Valuation and Equity Research",,,2,Prompting Techniques,,,False,3,3,4,2,True,True,4,2,4,2
+82,FundamentalAgent: LLM Agent for Fundamental Analysis,Grant,2024,4,"Investment Analysis, Valuation and Equity Research",,,5,Agentic Applications,,,False,3,3,4,5,True,True,4,5,4,5
+83,FinLLM-Finetune: Fine-tuning LLMs for Financial Analysis and Valuation,Hayes,2024,4,"Investment Analysis, Valuation and Equity Research",,,4,Finetuning,,,False,3,3,4,4,True,True,4,4,4,4
+84,FinLLM-Survey: A Survey of Large Language Models for Finance,Zhao,2024,8,"Benchmarking, Surveys, Evaluation and Datasets",,,1,Surveys and Benchmarks,,,False,3,3,8,1,True,True,8,1,8,1

@@ -1,0 +1,11 @@
+Model,Base_Model,Parameters,Specialization,Key_Features
+BloombergGPT,BLOOM (176B),50B,Financial text,Trained on Bloomberg financial corpus
+FinGPT,LLaMA/GPT variants,7B-70B,Financial NLP,"Open-source, RLHF fine-tuning on financial data"
+FinBERT,BERT-base,110M,Financial sentiment,Fine-tuned on financial news and reports
+FinLLaMA,LLaMA,7B-13B,Financial analysis,Fine-tuned on financial datasets
+FinLLaVA,LLaVA,7B,Financial multimodal,Multimodal financial analysis with charts
+FinMA/PIXIU,LLaMA,7B-30B,Financial tasks,PIXIU benchmark with FinMA model
+InvestLM,LLaMA-65B,65B,Investment analysis,Fine-tuned on investment-related financial data
+BioFinBERT,BERT,110M,Biotech finance,Domain-specific for biotech financial analysis
+FLANG,BERT/ELECTRA,110M-335M,Financial language,Financial language model with domain vocabulary
+Chronos,T5,20M-710M,Time-series forecasting,Amazon foundation model for time-series

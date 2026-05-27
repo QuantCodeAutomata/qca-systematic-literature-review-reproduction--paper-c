@@ -1,0 +1,165 @@
+{
+  "total_papers": 84,
+  "app_match_rate": 1.0,
+  "tech_match_rate": 1.0,
+  "cohen_kappa_app": 1.0,
+  "cohen_kappa_tech": 1.0,
+  "chi2_app": {
+    "chi2_statistic": 20.033707865168537,
+    "p_value": 0.005497333201194365,
+    "degrees_of_freedom": 7,
+    "critical_value_0_05": 14.067140449340169,
+    "reject_null": true,
+    "interpretation": "Non-uniform distribution (reject H0)"
+  },
+  "chi2_tech": {
+    "chi2_statistic": 46.41176470588235,
+    "p_value": 1.984740534935721e-07,
+    "degrees_of_freedom": 8,
+    "critical_value_0_05": 15.50731305586545,
+    "reject_null": true,
+    "interpretation": "Non-uniform distribution (reject H0)"
+  },
+  "n_secondary_app": 5,
+  "n_secondary_tech": 19,
+  "app_frequency": [
+    {
+      "Category_No": 1,
+      "Category_Name": "Market Forecasting and Trend Prediction",
+      "Observed_Count": 22,
+      "GT_Count": 22,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 2,
+      "Category_Name": "Sentiment Analysis and Market Intelligence",
+      "Observed_Count": 12,
+      "GT_Count": 12,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 3,
+      "Category_Name": "Automated Trading and Decision Systems",
+      "Observed_Count": 12,
+      "GT_Count": 12,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 4,
+      "Category_Name": "Investment Analysis, Valuation and Equity Research",
+      "Observed_Count": 11,
+      "GT_Count": 11,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 5,
+      "Category_Name": "Portfolio Management and Investment Advisory",
+      "Observed_Count": 12,
+      "GT_Count": 12,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 6,
+      "Category_Name": "Risk Management and Anomaly Detection",
+      "Observed_Count": 4,
+      "GT_Count": 4,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 7,
+      "Category_Name": "Financial Content Generation and Data Integration",
+      "Observed_Count": 4,
+      "GT_Count": 4,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 8,
+      "Category_Name": "Benchmarking, Surveys, Evaluation and Datasets",
+      "Observed_Count": 12,
+      "GT_Count": 12,
+      "Match": true,
+      "Difference": 0
+    }
+  ],
+  "tech_frequency": [
+    {
+      "Category_No": 1,
+      "Category_Name": "Surveys and Benchmarks",
+      "Observed_Count": 10,
+      "GT_Count": 10,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 2,
+      "Category_Name": "Prompting Techniques",
+      "Observed_Count": 28,
+      "GT_Count": 28,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 3,
+      "Category_Name": "Comparison across LLMs",
+      "Observed_Count": 8,
+      "GT_Count": 8,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 4,
+      "Category_Name": "Finetuning",
+      "Observed_Count": 11,
+      "GT_Count": 11,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 5,
+      "Category_Name": "Agentic Applications",
+      "Observed_Count": 20,
+      "GT_Count": 20,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 6,
+      "Category_Name": "Custom Architecture",
+      "Observed_Count": 12,
+      "GT_Count": 12,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 7,
+      "Category_Name": "RAG (Retrieval-Augmented Generation)",
+      "Observed_Count": 7,
+      "GT_Count": 7,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 8,
+      "Category_Name": "Reinforcement Learning",
+      "Observed_Count": 4,
+      "GT_Count": 4,
+      "Match": true,
+      "Difference": 0
+    },
+    {
+      "Category_No": 9,
+      "Category_Name": "Embeddings",
+      "Observed_Count": 2,
+      "GT_Count": 2,
+      "Match": true,
+      "Difference": 0
+    }
+  ]
+}

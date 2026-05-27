@@ -1,0 +1,9 @@
+Category_No,Category_Name,Observed_Count,GT_Count,Match,Difference
+1,Market Forecasting and Trend Prediction,22,22,True,0
+2,Sentiment Analysis and Market Intelligence,12,12,True,0
+3,Automated Trading and Decision Systems,12,12,True,0
+4,"Investment Analysis, Valuation and Equity Research",11,11,True,0
+5,Portfolio Management and Investment Advisory,12,12,True,0
+6,Risk Management and Anomaly Detection,4,4,True,0
+7,Financial Content Generation and Data Integration,4,4,True,0
+8,"Benchmarking, Surveys, Evaluation and Datasets",12,12,True,0
